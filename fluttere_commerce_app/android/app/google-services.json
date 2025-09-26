@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "557076250699",
+    "project_id": "ecomerce-bbae2",
+    "storage_bucket": "ecomerce-bbae2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557076250699:android:181bc35704e2beaebf4dce",
+        "android_client_info": {
+          "package_name": "com.example.fluttere_commerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "557076250699-0o0nkcforig2minlu0pvbm2f4ci99rej.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjV_rZhrruJWn0RsMRy4SFP5hV7zKNRAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "557076250699-0o0nkcforig2minlu0pvbm2f4ci99rej.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
